@@ -1,4 +1,4 @@
-<h1>Senior Ruby on Rails & React.JS Developer 👋</h1>
+<h1>Full Stack Engineer 👋</h1>
 
 <img src="https://komarev.com/ghpvc/?username=eedevstar&style=plastic">
 
